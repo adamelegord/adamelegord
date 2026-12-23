@@ -1,14 +1,8 @@
 <div align="center">
 
-# Arka Elvano Serein
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1207,100:d4af37&height=220&section=header&text=Arka%20Elvano%20Serein&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Homelab%20%C2%B7%20Android%20TV%20%C2%B7%20Property%20Content&descAlignY=58&descSize=20)
 
-**Homelab tinkerer · Android TV customizer · Property content producer**
-
-Jakarta, Indonesia 🇮🇩
-
-[![GitHub followers](https://img.shields.io/github/followers/adamelegord?style=flat-square&color=d4af37&labelColor=0d1117)](https://github.com/adamelegord)
-[![CleanYourTV](https://img.shields.io/badge/CleanYourTV-Xiaomi%20TV%20A%20Pro%2043-d4af37?style=flat-square&labelColor=0d1117)](https://github.com/adamelegord/cleanyourtv)
-[![Homelab](https://img.shields.io/badge/Homelab-Armbian%2024%2F7-2ea043?style=flat-square&labelColor=0d1117)](#current-projects)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=D4AF37&center=true&vCenter=true&width=620&lines=Small+hardware%2C+tidy+systems.;Dual-LAN+homelab+on+guard+24%2F7.;Seasonal+wallpapers+on+the+family+TV.;No+duplicated+information.)](https://github.com/adamelegord)
 
 </div>
 
@@ -49,4 +43,6 @@ and a small team of AI assistants coordinated through GitHub and Google Drive.
 
 <div align="center">
 <sub>Small hardware, tidy systems, no duplicated information.</sub>
+
+![Profile views](https://komarev.com/ghpvc/?username=adamelegord&color=d4af37&style=flat-square&label=Profile+views)
 </div>
