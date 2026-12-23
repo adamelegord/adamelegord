@@ -39,6 +39,20 @@ and a small team of AI assistants coordinated through GitHub and Google Drive.
 
 </div>
 
+### Contribution snake
+
+<div align="center">
+
+![snake](https://raw.githubusercontent.com/adamelegord/adamelegord/output/github-contribution-grid-snake-dark.svg)
+
+![Streak](https://streak-stats.demolab.com?user=adamelegord&theme=tokyonight&hide_border=true&background=0d1117&ring=d4af37&fire=d4af37&currStreakLabel=d4af37)
+
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=adamelegord&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=d4af37&line=d4af37&point=ffffff)
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=adamelegord&theme=tokyonight&no-frame=true&no-bg=true&column=6)](https://github.com/adamelegord)
+
+</div>
+
 ---
 
 <div align="center">
